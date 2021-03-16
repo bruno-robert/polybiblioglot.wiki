@@ -36,7 +36,7 @@ The prerequisites were the longest part, now you can install Polybiblioglot in 4
 then
 `source ./env/bin/activate`
 
-4. install python dependancies
+4. install python dependencies
 `pip install -r requirements.txt`
 
 ## Running Polybiblioglot
